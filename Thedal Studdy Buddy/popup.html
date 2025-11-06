@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Buddy</title>
+    <link rel="stylesheet" href="popup.css" />
+
+
+</head>
+
+<body>
+    <div class="dabba">
+        <header>
+            <h1>Study Buddy!! </h1>
+            <p class="subtitle">Level up your learning with pixel cat! ❤️</p>
+        </header>
+
+        <section class="actions">
+            <button id="scanDoc">📄 Scan Document</button>
+            <button id="generateFlashcardsBtn">🧠 Generate Flashcards</button>
+            <button id="createQuizBtn">📝 Create Quiz</button>
+            <button id="scheduleBtn">📅 My Schedule</button>
+            <button id="changeNameBtn">🔁 Change Name</button>
+        </section>
+
+        <section class="gamification">
+            <div class="name-entry">
+                <label for="usernameInput">Enter your name:</label>
+                <input type="text" id="usernameInput" placeholder="PixelPal123" />
+                <button id="saveNameBtn">💾 Save</button>
+                <button id="changeNameBtn">🔁 Change Name</button>
+            </div>
+            <h2>🐾 Sup</h2>
+            <div id="catStatus">
+                <video id="catVideo" autoplay muted loop playsinline width="300">
+                    <source src="Meow.mp4.mp4" type="video/mp4" />
+                    Your browser does not support the video tag.
+                </video>
+                <p>XP: <span id="xpCount">0</span> | Coins: <span id="coinCount">0</span></p>
+                <div class="xp-bar">
+                    <div class="xp-fill"></div>
+                </div>
+                <br />
+                <button id="shopBtn">🛍️ Cat Shop</button>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>Made with ❤️ by team Hack to the Future</p>
+        </footer>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+body {
+    font-family: 'Press Start 2P', cursive;
+    background-color: #fdf6e3;
+    color: #333;
+    margin: 0;
+    padding: 10px;
+    width: 300px;
+    box-sizing: border-box;
+}
+
+.dabba {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 16px;
+    margin: 0;
+}
+
+.subtitle {
+    font-size: 10px;
+    color: #f115d3;
+}
+
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 10px 0;
+    width: 100%;
+}
+
+button {
+    font-family: 'Press Start 2P', cursive;
+    background-color: #a27cb8;
+    border: 2px solid #333;
+    padding: 6px;
+    font-size: 10px;
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+}
+
+#scanDoc {
+    background-color: #FFcdb2;
+}
+
+#generateFlashcardsBtn {
+    background-color: #ffb4a2;
+}
+
+#createQuizBtn {
+    background-color: #e5989b;
+}
+
+#scheduleBtn {
+    background-color: #a27cb8;
+}
+
+#changeNameBtn {
+    background-color: #725572;
+}
+
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.2);
+}
+
+.gamification {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.gamification h2 {
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+#catStatus {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#catStatus img {
+    width: 64px;
+    height: 64px;
+    image-rendering: pixelated;
+    margin-bottom: 5px;
+}
+
+footer {
+    font-size: 8px;
+    color: #84d4cd;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.xp-bar {
+    width: 80%;
+    height: 10px;
+    background-color: #ffe5ec;
+    border: 2px solid #ffb4a2;
+    border-radius: 6px;
+    margin-top: 6px;
+    position: relative;
+    overflow: hidden;
+}
+
+.xp-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #a202ff, #ff003c);
+    transition: width 0.3s ease;
+    border-radius: 6px 0 0 6px;
+}
+
+.name-entry {
+    margin-bottom: 1em;
+    text-align: center;
+}
+
+.name-entry label {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.name-entry input {
+    padding: 6px 10px;
+    border: 2px solid #ffcce0;
+    border-radius: 8px;
+    background-color: #fff0f5;
+    font-family: 'Comic Sans MS', cursive;
+    margin: 0.5em 0;
+}
+
+.name-entry button {
+    padding: 6px 12px;
+    background-color: #ff99cc;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.name-entry button:hover {
+    background-color: #ff66b2;
+}

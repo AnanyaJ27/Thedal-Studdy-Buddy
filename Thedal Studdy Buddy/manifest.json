@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "StudyBuddy",
+  "version": "1.0",
+  "description": "Scan documents, generate flashcards, and raise a virtual cat as you learn!",
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon.jpg",
+      "48": "icons/icon.jpg",
+      "128": "icons/icon.jpg"
+    }
+  },
+  "permissions": ["storage", "activeTab"],
+  "host_permissions": ["https://api.openai.com/*"]
+}
